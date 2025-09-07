@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Santos & Alencar Advocacia | Excelência Jurídica</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .text-gradient {
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            background-image: linear-gradient(to right, #ffffff, #d4af37);
+        }
+        .bg-gradient-gold {
+            background-image: linear-gradient(to right, #d4af37, #b8860b);
+        }
+    </style>
+</head>
+<body class="bg-slate-900 text-slate-50">
+
+    <!-- Header and Navigation -->
+    <header class="bg-slate-900 py-6 px-4 md:px-16 fixed w-full z-50 shadow-lg transition-transform duration-300">
+        <nav class="container mx-auto flex justify-between items-center">
+            <a href="#" class="text-xl md:text-2xl font-bold text-slate-50">Santos & Alencar</a>
+            <div class="hidden md:flex space-x-8 text-lg font-medium">
+                <a href="#sobre" class="hover:text-amber-500 transition duration-300">Sobre</a>
+                <a href="#areas" class="hover:text-amber-500 transition duration-300">Áreas de Atuação</a>
+                <a href="#equipe" class="hover:text-amber-500 transition duration-300">Equipe</a>
+                <a href="#contato" class="py-2 px-6 rounded-lg bg-blue-600 hover:bg-blue-700 transition duration-300 shadow-md">Contato</a>
+            </div>
+            <button id="mobile-menu-button" class="md:hidden text-slate-50 focus:outline-none">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                </svg>
+            </button>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden absolute top-full left-0 w-full bg-slate-800 shadow-xl transition-all duration-300">
+            <div class="flex flex-col items-center py-4 space-y-4 text-lg font-medium">
+                <a href="#sobre" class="w-full text-center py-2 hover:bg-slate-700 transition duration-300">Sobre</a>
+                <a href="#areas" class="w-full text-center py-2 hover:bg-slate-700 transition duration-300">Áreas de Atuação</a>
+                <a href="#equipe" class="w-full text-center py-2 hover:bg-slate-700 transition duration-300">Equipe</a>
+                <a href="#contato" class="w-full text-center py-2 hover:bg-slate-700 transition duration-300">Contato</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="h-screen flex items-center justify-center text-center bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1520623334588-e9f06c11b01c?q=80&w=2940&auto=format&fit=crop');">
+            <div class="absolute inset-0 bg-slate-900 opacity-80"></div>
+            <div class="relative z-10 p-4 md:p-8">
+                <h1 class="text-4xl md:text-7xl font-bold mb-4 leading-tight text-gradient">Excelência Jurídica com Foco no Cliente</h1>
+                <p class="text-lg md:text-2xl text-slate-200 max-w-3xl mx-auto mb-8">Nossa missão é fornecer soluções jurídicas personalizadas e eficazes, construindo relações de confiança e garantindo os melhores resultados para nossos clientes.</p>
+                <a href="#contato" class="py-4 px-10 text-lg md:text-xl rounded-lg bg-blue-600 hover:bg-blue-700 transition duration-300 shadow-lg font-medium">Fale Conosco</a>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="sobre" class="py-24 px-4 md:px-16 bg-slate-800">
+            <div class="container mx-auto flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <img src="https://live.staticflickr.com/7458/16443127261_dec49fd28a_b.jpg?auto=format&fit=crop" alt="[Imagem de um escritório moderno com um fundo de livros e iluminação suave]" class="rounded-2xl shadow-xl transform hover:scale-105 transition duration-300 w-full">
+                </div>
+                <div class="md:w-1/2 text-center md:text-left">
+                    <h2 class="text-4xl md:text-5xl font-bold mb-6 text-blue-400">Sobre Nós</h2>
+                    <p class="text-lg text-slate-300 leading-relaxed mb-4">O escritório Santos & Alencar Advocacia nasceu da união de dois advogados com a mesma visão: a de que o direito é uma ferramenta de transformação social. Com mais de 15 anos de experiência, nossa equipe é dedicada a oferecer um serviço jurídico de alta qualidade, pautado na ética, transparência e no profundo conhecimento das leis. Acreditamos que cada caso é único e merece atenção total e uma estratégia personalizada.</p>
+                    <p class="text-lg text-slate-300 leading-relaxed">Nossa atuação se destaca pelo compromisso em entender as necessidades de nossos clientes e em buscar soluções inovadoras e eficazes, seja por meio de negociações, mediações ou litígios. Sua confiança é o nosso maior patrimônio.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Practice Areas Section -->
+        <section id="areas" class="py-24 px-4 md:px-16">
+            <div class="container mx-auto">
+                <h2 class="text-4xl md:text-5xl font-bold text-center mb-16 text-blue-400">Áreas de Atuação</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                    <!-- Area 1 -->
+                    <div class="bg-slate-800 p-8 rounded-2xl shadow-xl transform hover:scale-105 transition duration-300">
+                        <h3 class="text-2xl font-semibold mb-4 text-amber-400">Direito Cível</h3>
+                        <p class="text-lg text-slate-300">Atuamos em diversas frentes do direito cível, incluindo contratos, responsabilidade civil, direitos do consumidor e questões imobiliárias, garantindo a defesa dos seus direitos com diligência e expertise.</p>
+                    </div>
+                    <!-- Area 2 -->
+                    <div class="bg-slate-800 p-8 rounded-2xl shadow-xl transform hover:scale-105 transition duration-300">
+                        <h3 class="text-2xl font-semibold mb-4 text-amber-400">Direito Empresarial</h3>
+                        <p class="text-lg text-slate-300">Oferecemos consultoria jurídica para empresas, auxiliando na constituição, fusões e aquisições, contratos comerciais, e na resolução de conflitos, protegendo os interesses do seu negócio.</p>
+                    </div>
+                    <!-- Area 3 -->
+                    <div class="bg-slate-800 p-8 rounded-2xl shadow-xl transform hover:scale-105 transition duration-300">
+                        <h3 class="text-2xl font-semibold mb-4 text-amber-400">Direito de Família</h3>
+                        <p class="text-lg text-slate-300">Prestamos suporte jurídico sensível e especializado em casos de divórcio, pensão alimentícia, guarda de filhos e sucessões, buscando sempre soluções que preservem o bem-estar da família.</p>
+                    </div>
+                    <!-- Area 4 -->
+                    <div class="bg-slate-800 p-8 rounded-2xl shadow-xl transform hover:scale-105 transition duration-300">
+                        <h3 class="text-2xl font-semibold mb-4 text-amber-400">Direito Trabalhista</h3>
+                        <p class="text-lg text-slate-300">Representamos empregados e empregadores em disputas trabalhistas, garantindo que os direitos sejam respeitados e que as relações de trabalho sejam justas e equilibradas.</p>
+                    </div>
+                    <!-- Area 5 -->
+                    <div class="bg-slate-800 p-8 rounded-2xl shadow-xl transform hover:scale-105 transition duration-300">
+                        <h3 class="text-2xl font-semibold mb-4 text-amber-400">Direito Tributário</h3>
+                        <p class="text-lg text-slate-300">Auxiliamos na gestão de tributos, planejamento fiscal e na defesa em contencioso administrativo e judicial, buscando a otimização da carga tributária e a regularidade fiscal.</p>
+                    </div>
+                    <!-- Area 6 -->
+                    <div class="bg-slate-800 p-8 rounded-2xl shadow-xl transform hover:scale-105 transition duration-300">
+                        <h3 class="text-2xl font-semibold mb-4 text-amber-400">Consultoria e Mediação</h3>
+                        <p class="text-lg text-slate-300">Oferecemos serviços de consultoria para prevenir litígios e mediação para resolver conflitos de forma amigável e eficiente, economizando tempo e recursos.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team Section -->
+        <section id="equipe" class="py-24 px-4 md:px-16 bg-slate-800">
+            <div class="container mx-auto text-center">
+                <h2 class="text-4xl md:text-5xl font-bold mb-16 text-blue-400">Nossa Equipe de Advogados</h2>
+                <div class="flex flex-col md:flex-row justify-center items-center gap-12">
+                    <!-- Member 1 -->
+                    <div class="bg-slate-900 p-8 rounded-2xl shadow-xl transform hover:scale-105 transition duration-300 w-full md:w-1/3">
+                        <img src="https://caeadvogados.pt/wp-content/uploads/2024/02/SOC_FCA.jpg" alt="[Foto do Dr. João Santos, advogado experiente]" class="rounded-full mx-auto w-48 h-48 object-cover mb-6">
+                        <h3 class="text-2xl font-semibold text-amber-400">Dr. João Santos</h3>
+                        <p class="text-lg text-slate-300 mb-4">Sócio-Fundador | Especialista em Direito Cível</p>
+                        <p class="text-md text-slate-400">Com vasta experiência em contencioso e consultoria, Dr. João Santos é reconhecido por sua abordagem estratégica e dedicação em cada detalhe, garantindo os melhores resultados para seus clientes.</p>
+                    </div>
+                    <!-- Member 2 -->
+                    <div class="bg-slate-900 p-8 rounded-2xl shadow-xl transform hover:scale-105 transition duration-300 w-full md:w-1/3">
+                        <img src="https://caeadvogados.pt/wp-content/uploads/2024/02/SOC_TTE.jpg" alt="[Foto da Dra. Maria Alencar, advogada de sucesso]" class="rounded-full mx-auto w-48 h-48 object-cover mb-6">
+                        <h3 class="text-2xl font-semibold text-amber-400">Dra. Maria Alencar</h3>
+                        <p class="text-lg text-slate-300 mb-4">Sócia-Fundadora | Especialista em Direito Empresarial</p>
+                        <p class="text-md text-slate-400">Dra. Maria Alencar é uma referência em direito empresarial, auxiliando grandes corporações e startups a navegarem no complexo mundo dos negócios com segurança e inovação jurídica.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="py-24 px-4 md:px-16">
+            <div class="container mx-auto text-center">
+                <h2 class="text-4xl md:text-5xl font-bold mb-16 text-blue-400">O Que Nossos Clientes Dizem</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                    <!-- Testimonial 1 -->
+                    <div class="bg-slate-800 p-8 rounded-2xl shadow-xl border border-blue-400 transform hover:scale-105 transition duration-300 flex flex-col items-center text-center">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmyixVSbI0KZs2iRULlTbqNlZsIuGS8J0w5Q&s" alt="[Imagem de Ana B., Empresária]" class="rounded-full w-24 h-24 object-cover mb-4">
+                        <p class="text-lg text-slate-200 italic mb-4">"A equipe de Santos & Alencar demonstrou um profissionalismo e uma competência inigualáveis. Resolveram meu caso com total transparência e eficiência. Recomendo de olhos fechados!"</p>
+                        <p class="text-lg font-semibold text-amber-400">- Ana B., Empresária</p>
+                    </div>
+                    <!-- Testimonial 2 -->
+                    <div class="bg-slate-800 p-8 rounded-2xl shadow-xl border border-blue-400 transform hover:scale-105 transition duration-300 flex flex-col items-center text-center">
+                        <img src="https://soeadm.ucsd.edu/uploads/JSOETools/News/2016/Siavash%20Mirarb%20headshot.jpg" alt="[Imagem de Paulo S., Professor]" class="rounded-full w-24 h-24 object-cover mb-4">
+                        <p class="text-lg text-slate-200 italic mb-4">"A sensibilidade e o cuidado da Dra. Maria Alencar foram fundamentais em um momento tão delicado da minha vida. Fui muito bem assistida e me senti segura em todas as etapas."</p>
+                        <p class="text-lg font-semibold text-amber-400">- Paulo S., Professor</p>
+                    </div>
+                    <!-- Testimonial 3 -->
+                    <div class="bg-slate-800 p-8 rounded-2xl shadow-xl border border-blue-400 transform hover:scale-105 transition duration-300 flex flex-col items-center text-center">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/2/24/Jeferson_Araujo_-_Desenvolvedor_de_Realidade_Aumentada.jpg" alt="[Imagem de Lucas F., Desenvolvedor]" class="rounded-full w-24 h-24 object-cover mb-4">
+                        <p class="text-lg text-slate-200 italic mb-4">"O conhecimento do Dr. João Santos sobre a área de contratos me poupou de grandes problemas. O trabalho foi preventivo e extremamente preciso. Um verdadeiro parceiro de negócios."</p>
+                        <p class="text-lg font-semibold text-amber-400">- Lucas F., Desenvolvedor</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contato" class="py-24 px-4 md:px-16 bg-slate-800">
+            <div class="container mx-auto grid grid-cols-1 md:grid-cols-2 gap-12">
+                <!-- Contact Form -->
+                <div class="bg-slate-900 p-8 rounded-2xl shadow-xl transform hover:scale-105 transition duration-300">
+                    <h2 class="text-4xl font-bold mb-6 text-blue-400">Entre em Contato</h2>
+                    <p class="text-lg text-slate-300 mb-8">Preencha o formulário abaixo e agende uma consulta. Responderemos o mais breve possível.</p>
+                    <form id="contact-form" class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-slate-200 mb-2">Nome Completo</label>
+                            <input type="text" id="name" name="name" required class="w-full p-3 rounded-lg bg-slate-800 text-slate-50 border border-slate-700 focus:border-blue-500 focus:outline-none transition-colors">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-slate-200 mb-2">E-mail</label>
+                            <input type="email" id="email" name="email" required class="w-full p-3 rounded-lg bg-slate-800 text-slate-50 border border-slate-700 focus:border-blue-500 focus:outline-none transition-colors">
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-slate-200 mb-2">Sua Mensagem</label>
+                            <textarea id="message" name="message" rows="4" required class="w-full p-3 rounded-lg bg-slate-800 text-slate-50 border border-slate-700 focus:border-blue-500 focus:outline-none transition-colors"></textarea>
+                        </div>
+                        <button type="submit" class="w-full py-3 rounded-lg bg-blue-600 hover:bg-blue-700 transition duration-300 text-lg font-semibold shadow-md">Enviar Mensagem</button>
+                    </form>
+                    <div id="success-message" class="hidden mt-6 p-4 text-center rounded-lg bg-green-500 text-white font-semibold">
+                        Sua mensagem foi enviada com sucesso!
+                    </div>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="bg-slate-900 p-8 rounded-2xl shadow-xl transform hover:scale-105 transition duration-300">
+                    <h2 class="text-4xl font-bold mb-6 text-blue-400">Localização e Contato</h2>
+                    <p class="text-lg text-slate-300 mb-4 flex items-center">
+                        <svg class="w-6 h-6 mr-3 text-amber-400" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                            <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"></path>
+                        </svg>
+                        Rua da Justiça, 123 - Conj. 101, Bairro Central, São Paulo - SP, CEP 01234-567
+                    </p>
+                    <p class="text-lg text-slate-300 mb-4 flex items-center">
+                        <svg class="w-6 h-6 mr-3 text-amber-400" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.774a11.025 11.025 0 005.419 5.419l.774-1.548a1 1 0 011.06-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path>
+                        </svg>
+                        (11) 3333-4444
+                    </p>
+                    <p class="text-lg text-slate-300 mb-6 flex items-center">
+                        <svg class="w-6 h-6 mr-3 text-amber-400" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"></path>
+                            <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"></path>
+                        </svg>
+                        contato@santosalencar.adv.br
+                    </p>
+                    <!-- Map placeholder -->
+                    <div class="bg-gray-700 h-64 rounded-xl overflow-hidden shadow-md">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.4851211116245!2d-46.6346288!3d-23.55052!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c83693245f%3A0x6b772c6764516315!2sPra%C3%A7a%20da%20S%C3%A9%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr"
+                            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 py-12 px-4 md:px-16 text-center text-slate-400">
+        <div class="container mx-auto">
+            <p>&copy; 2025 Santos & Alencar Advocacia. Todos os direitos reservados.</p>
+            <p class="mt-2">Site criado por Marco Ramos - Instagram: @marcoramosdigital</p>
+            <div class="mt-4 flex justify-center space-x-6">
+                <a href="#" class="hover:text-amber-500 transition duration-300">Termos de Uso</a>
+                <a href="#" class="hover:text-amber-500 transition duration-300">Política de Privacidade</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Simple form submission handler
+        const contactForm = document.getElementById('contact-form');
+        const successMessage = document.getElementById('success-message');
+        contactForm.addEventListener('submit', function (e) {
+            e.preventDefault();
+            // In a real application, you would send the form data to a server here.
+            console.log('Formulário enviado!');
+            contactForm.reset();
+            successMessage.classList.remove('hidden');
+            setTimeout(() => {
+                successMessage.classList.add('hidden');
+            }, 5000);
+        });
+    </script>
+</body>
+</html>
